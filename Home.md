@@ -14,6 +14,6 @@ And, of course, it aim's to make the journey through the fractal worlds interest
 * formula initial calculation parameters - point in the fractal universe where the observer is situated;
 * sequential parameters change - route through the universe;
 * range of coordinates among which the image is calculated - focus, the direction of view;
-* map - the Mondelbrot set for the specific formula.
+* map - Mondelbrot set for the specific formula.
 
 Regards, Prokhor Leikin
